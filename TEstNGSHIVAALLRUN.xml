@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="SeleniumSuite" parallel="false">
+
+    <test name="ChromeTests">
+    <group name = "smoke">
+     <classes>
+            <class name="tests.Logintest"/> 
+    
+            <class name="tests.DashBoardTest"/>
+            
+           
+        </classes>
+    </group>
+        
+    </test>
+
+</suite>
